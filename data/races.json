@@ -1,0 +1,17 @@
+{
+  "updated": "Demo data - replace odds close to post time",
+  "races": [
+    {"id":"race1", "track":"Churchill Downs", "number":1, "title":"Race 1", "surface":"Dirt", "distance":"6 furlongs", "post_time":"TBD", "horses":[
+      {"name":"Fast Break", "odds":"5-1", "speed":83, "form":78, "class_fit":76, "pace":88, "jockey_trainer":72},
+      {"name":"Rail Runner", "odds":"3-1", "speed":79, "form":81, "class_fit":80, "pace":74, "jockey_trainer":77},
+      {"name":"Late Charge", "odds":"8-1", "speed":75, "form":73, "class_fit":74, "pace":82, "jockey_trainer":70},
+      {"name":"Bluegrass Boy", "odds":"12-1", "speed":72, "form":70, "class_fit":71, "pace":76, "jockey_trainer":69}
+    ]},
+    {"id":"race2", "track":"Churchill Downs", "number":2, "title":"Race 2", "surface":"Turf", "distance":"1 mile", "post_time":"TBD", "horses":[
+      {"name":"Turf King", "odds":"2-1", "speed":86, "form":84, "class_fit":83, "pace":77, "jockey_trainer":81},
+      {"name":"Longshot Lou", "odds":"15-1", "speed":78, "form":76, "class_fit":75, "pace":83, "jockey_trainer":73},
+      {"name":"Inside Trip", "odds":"7-2", "speed":81, "form":79, "class_fit":82, "pace":80, "jockey_trainer":78},
+      {"name":"Morning Mist", "odds":"10-1", "speed":74, "form":72, "class_fit":73, "pace":79, "jockey_trainer":71}
+    ]}
+  ]
+}
